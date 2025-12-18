@@ -1,7 +1,7 @@
 # ABOUT-THE-GOD
 coolest guy on earth
 # 💫 About Me:
-Student in Industrial Engineer<br>I liek you
+Student in Industrial Engineer
 
 
 ## 🌐 Socials:
